@@ -6082,5 +6082,119 @@
     "address": "0xb2000000000000000000006efb1cc2586965ae78",
     "symbol": "YSSc",
     "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0x2081ab0d9ec9e4303234ab26d86b20b3367946ee",
+    "symbol": "EIGEN",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xc227717ef4ae4d982e14789eb33ba942243c3fee",
+    "symbol": "MOZ",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x9cbd543f1b1166b2df36b68eb6bb1dce24e6abdf",
+    "symbol": "BASED",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xd71552d9e08e5351adb52163b3bbbc4d7de53ce1",
+    "symbol": "AITECH",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x091a5a1e3aa8b96ab0fb0bc217f5e60ec4c611a0",
+    "symbol": "LevETH",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x416bd43bc76d496ff49923c20ecaf86b52ab078d",
+    "symbol": "HBR",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x22a2488fe295047ba13bd8cccdbc8361dbd8cf7c",
+    "symbol": "SONNE",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xf34e0cff046e154cafcae502c7541b9e5fd8c249",
+    "symbol": "THALES",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x12c26138b666360ab2b7a1b149df9cf6642cdfbf",
+    "symbol": "ICL",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xd1db4851bcf5b41442caa32025ce0afe6b8eabc2",
+    "symbol": "ZOOMER",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x5a76a56ad937335168b30df3aa1327277421c6ae",
+    "symbol": "VELA",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x091a5abe6616e26268e5eecff256c2212fce2707",
+    "symbol": "BondETH",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xefb97aaf77993922ac4be4da8fbc9a2425322677",
+    "symbol": "USD3",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x0645bc5cdff2376089323ac20df4119e48e4bcc4",
+    "symbol": "JOJO",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x4ed9c2cb1c0331afd73fef1be5dea4866d8ea5f9",
+    "symbol": "HYB",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x750cf88d9e0c2bcedeec31d5faad6ed6e3f1abc6",
+    "symbol": "XCAD",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x0fd122a924c4528a78a8141bddd38a0e5ba35fa5",
+    "symbol": "CREATOR",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0x38815a4455921667d673b4cb3d48f0383ee93400",
+    "symbol": "pSTAKE",
+    "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xeff2a458e464b07088bdb441c21a42ab4b61e07e",
+    "symbol": "PDT",
+    "decimals": 18
   }
 ]
