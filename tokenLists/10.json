@@ -1708,5 +1708,77 @@
     "address": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
     "symbol": "eBTC",
     "decimals": 8
+  },
+  {
+    "chainId": 10,
+    "address": "0x39fde572a18448f8139b7788099f0a0740f51205",
+    "symbol": "OATH",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x67ccea5bb16181e7b4109c9c2143c24a1c2205be",
+    "symbol": "FXS",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x5d47baba0d66083c52009271faf3f50dcc01023c",
+    "symbol": "UNIDX",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x2513486f18eee1498d7b6281f668b955181dd0d9",
+    "symbol": "XOPENX",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x0000206329b97db379d5e1bf586bbdb969c63274",
+    "symbol": "USDA",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x1ec50880101022c11530a069690f5446d1464592",
+    "symbol": "USDy",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x14778860e937f509e651192a90589de711fb88a9",
+    "symbol": "CYBER",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x58b9cb810a68a7f3e1e4f8cb45d1b9b3c79705e8",
+    "symbol": "NEXT",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0xb9243c495117343981ec9f8aa2abffee54396fc0",
+    "symbol": "USDpy",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x7a1263ec3bf0a19e25c553b8a2c312e903262c5e",
+    "symbol": "SAIL",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0xb532178708814f0c174b29b991d2b355106afbc3",
+    "symbol": "AST",
+    "decimals": 18
+  },
+  {
+    "chainId": 10,
+    "address": "0x5976d4c3bcfc1c5f90ab1419d7f3ddf109cea35a",
+    "symbol": "GNode",
+    "decimals": 18
   }
 ]

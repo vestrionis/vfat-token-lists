@@ -2857,5 +2857,23 @@
     "address": "0x72be1277e198d0c476869253cb4e62807e14533c",
     "symbol": "RAETO",
     "decimals": 18
+  },
+  {
+    "chainId": 4663,
+    "address": "0x5e49e1f85813f2b65858860a3fa231b4186f2e0e",
+    "symbol": "PENDLE",
+    "decimals": 18
+  },
+  {
+    "chainId": 4663,
+    "address": "0xd1e861cc5eee7ea88649206b74504d78ccd7aeea",
+    "symbol": "LUTE",
+    "decimals": 18
+  },
+  {
+    "chainId": 4663,
+    "address": "0x325ed5a3617b1eaab6ebeefcc2af084beef49ece",
+    "symbol": "RAPH",
+    "decimals": 18
   }
 ]
