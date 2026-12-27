@@ -6196,5 +6196,29 @@
     "address": "0xeff2a458e464b07088bdb441c21a42ab4b61e07e",
     "symbol": "PDT",
     "decimals": 18
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb20000000000000000000054e32549296d805cb2",
+    "symbol": "IQQc",
+    "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000edd89a22daa6fc7810",
+    "symbol": "IVVc",
+    "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0xb200000000000000000000efd976d1442314ec82",
+    "symbol": "SOXXc",
+    "decimals": 8
+  },
+  {
+    "chainId": 8453,
+    "address": "0x8d58c0c60b8d6b88fa98b291a646db34d0f98258",
+    "symbol": "RLUSD",
+    "decimals": 18
   }
 ]
