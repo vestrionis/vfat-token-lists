@@ -3484,12 +3484,6 @@
   },
   {
     "chainId": 137,
-    "symbol": "MSC",
-    "decimals": 18,
-    "address": "0x5d2375c6af4b7de4e395ada20aab937895b4fa70"
-  },
-  {
-    "chainId": 137,
     "symbol": "BANANA",
     "decimals": 18,
     "address": "0x5d47baba0d66083c52009271faf3f50dcc01023c"

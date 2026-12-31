@@ -883,12 +883,6 @@
   },
   {
     "chainId": 1,
-    "symbol": "BNV",
-    "decimals": 18,
-    "address": "0x072987d5b36ad8d45552aed98879a7101ccdd749"
-  },
-  {
-    "chainId": 1,
     "symbol": "SUKU",
     "decimals": 18,
     "address": "0x0763fdccf1ae541a5961815c0872a8c5bc6de4d7"
@@ -4225,12 +4219,6 @@
   },
   {
     "chainId": 1,
-    "symbol": "FLOKIPUP",
-    "decimals": 9,
-    "address": "0x259fba5ae8b626483e1e589e8d60a5413a2157d2"
-  },
-  {
-    "chainId": 1,
     "symbol": "AXL",
     "decimals": 18,
     "address": "0x25b24b3c47918b7962b3e49c4f468367f73cc0e0"
@@ -5935,12 +5923,6 @@
   },
   {
     "chainId": 1,
-    "symbol": "REALT-S-19317-GABLE",
-    "decimals": 18,
-    "address": "0x34ed9e71449529e034d0326cfbb3b5ccdca00cbc"
-  },
-  {
-    "chainId": 1,
     "symbol": "PLSD",
     "decimals": 12,
     "address": "0x34f0915a5f15a66eba86f6a58be1a471fb7836a7"
@@ -6844,12 +6826,6 @@
     "symbol": "BITBTC",
     "decimals": 18,
     "address": "0x3c513db8bdc3806e4489d62c3d549a5aaf6a4e97"
-  },
-  {
-    "chainId": 1,
-    "symbol": "REALT-S-9165-KENSIN",
-    "decimals": 18,
-    "address": "0x3c56d5e887d8fa7ae1ba65bf7eccc25ec09eaf18"
   },
   {
     "chainId": 1,
@@ -17350,12 +17326,6 @@
   },
   {
     "chainId": 1,
-    "symbol": "SPROUT",
-    "decimals": 18,
-    "address": "0x9b8e9d523d1d6bc8eb209301c82c7d64d10b219e"
-  },
-  {
-    "chainId": 1,
     "symbol": "DOGEFI",
     "decimals": 18,
     "address": "0x9b9087756eca997c5d595c840263001c9a26646d"
@@ -25216,12 +25186,6 @@
   },
   {
     "chainId": 1,
-    "symbol": "REALT-S-15048-FREEL",
-    "decimals": 18,
-    "address": "0xe3902e329ef2d3fd7666022c139d75bcc984b7a5"
-  },
-  {
-    "chainId": 1,
     "symbol": "DFGL",
     "decimals": 18,
     "address": "0xe3a64a3c4216b83255b53ec7ea078b13f21a7dad"
@@ -26923,12 +26887,6 @@
     "symbol": "POWER",
     "decimals": 18,
     "address": "0xf2f9a7e93f845b3ce154efbeb64fb9346fcce509"
-  },
-  {
-    "chainId": 1,
-    "symbol": "DEFIDO",
-    "decimals": 9,
-    "address": "0xf32122561d51e891b823dec2b42f644884c1cd91"
   },
   {
     "chainId": 1,
